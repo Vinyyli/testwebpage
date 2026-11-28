@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testisivu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Testisivu</h1>
+    <p>GitHub Pagesilla julkaistu.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Ensimmäinen kortti</h2>
+      <p>Tähän tulee myöhemmin dashboardin sisältöä.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Päivitetty: <span id="updated"></span></p>
+  </footer>
+
+  <script>
+    document.getElementById("updated").textContent =
+      new Date(document.lastModified).toLocaleString("fi-FI");
+  </script>
+</body>
+</html>
